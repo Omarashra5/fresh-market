@@ -1,0 +1,15 @@
+.off {
+    width: fit-content;
+    position: absolute;
+    left:460px;
+    top: 15px;
+    border-radius: 10px;
+}
+
+.price {
+    text-decoration: line-through;
+}
+
+image{
+    width: 300pz;
+}
